@@ -1,0 +1,29 @@
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0f172a;
+}
+
+.big-circle {
+  width: 700px;
+  height: 700px;
+  background: lightblue;
+  border-radius: 50%;
+  position: relative;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+.small-circle {
+  width: 350px;
+  height: 350px;
+  background: #fff;
+  border-radius: 50%;
+  position: absolute;
+  top: -175px;   /* adha bahir (350/2) */
+  left: -175px;  /* adha bahir (350/2) */
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
